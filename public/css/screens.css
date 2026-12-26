@@ -1,0 +1,39 @@
+.coin-chip { display: flex; align-items: center; gap: 8px; background: #ffffff17; padding: 6px 16px; border-radius: 99px; font-size: 17px; }
+.coin-chip i { width: 18px; height: 18px; border-radius: 50%; background: var(--gold); box-shadow: inset 0 0 0 3px #ffd478; }
+
+/* منظره: طاق ایرانی که شهر بازیکن داخلش رشد می‌کند */
+.vista { flex: 1; min-height: 300px; display: flex; flex-direction: column; align-items: center; text-align: center; overflow: hidden;
+    border-radius: 48% 48% 18px 18px / 30% 30% 18px 18px; background: linear-gradient(#1d5a85 0%, #3f9aa3 42%, #f4c57a 68%, var(--sand) 68%);
+    border: 5px solid var(--tile); outline: 2px solid var(--gold); outline-offset: -10px; padding-top: 30px; }
+.vista h1 { font-size: 64px; font-weight: 900; line-height: 1.2; text-shadow: 0 4px 0 #0d234166; }
+.vista p { font-weight: 600; font-size: 14px; }
+.skyline { flex: 1; width: 100%; position: relative; min-height: 180px; }
+.plot { position: absolute; width: 27%; aspect-ratio: 1; }
+.plot.is-empty { height: 8px; aspect-ratio: auto; width: 14%; border-radius: 50%; background: var(--sand-deep); }
+.plot--9 { right: 34%; bottom: 33%; width: 33%; }
+.plot--8 { right: 9%; bottom: 30%; }
+.plot--7 { left: 9%; bottom: 31%; }
+.plot--6 { right: 2%; bottom: 14%; width: 30%; }
+.plot--5 { left: 2%; bottom: 13%; width: 30%; }
+.plot--4 { right: 26%; bottom: 8%; }
+.plot--3 { left: 27%; bottom: 10%; }
+.plot--2 { right: 12%; bottom: 0; width: 20%; }
+.plot--1 { left: 40%; bottom: 0; width: 20%; }
+
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mode { display: flex; flex-direction: column; align-items: center; padding: 10px; border-radius: 16px; background: var(--tile); box-shadow: 0 4px 0 #0f716c; }
+.mode b { font-size: 18px; font-weight: 800; }
+.mode small { font-size: 12.5px; }
+.mode--main { grid-column: 1 / -1; background: var(--gold); box-shadow: 0 4px 0 #b87708; color: var(--ink); padding: 14px; }
+.mode--main b { font-size: 24px; font-weight: 900; }
+.gift { border: 1.5px dashed #ffffff66; border-radius: 12px; padding: 6px; font-size: 14px; }
+.dock { display: flex; justify-content: space-around; }
+.dock button { display: flex; flex-direction: column; align-items: center; font-size: 12px; min-width: 64px; }
+
+#mission-list h2 { font-size: 18px; margin: 16px 0 8px; color: var(--sand); }
+.mission { display: flex; align-items: center; gap: 12px; width: 100%; text-align: right; padding: 10px 12px; margin-bottom: 8px; border-radius: 14px; background: #ffffff14; }
+.mission.is-done { background: #1ba7a055; }
+.mission__n { width: 38px; height: 38px; flex: none; display: grid; place-items: center; border-radius: 50% 50% 8px 8px; background: var(--sand); color: var(--ink); font-weight: 900; }
+.mission__goal { flex: 1; font-weight: 700; }
+.mission__goal small { display: block; font-weight: 400; opacity: .7; }
+.mission__stars { color: var(--gold); direction: ltr; }
