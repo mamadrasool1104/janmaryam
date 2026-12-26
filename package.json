@@ -1,0 +1,12 @@
+{
+  "name": "abadi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler pages dev public --d1=DB=abadi-local",
+    "test": "node --test tests/engine.test.mjs",
+    "missions": "node tools/build-missions.mjs",
+    "preview": "node tools/build-preview.mjs"
+  }
+}

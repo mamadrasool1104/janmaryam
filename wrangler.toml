@@ -1,0 +1,10 @@
+name = "abadi"
+compatibility_date = "2026-11-01"
+# pages_build_output_dir = "public"
+
+# پس از ساخت دیتابیس (npx wrangler d1 create abadi-db) شناسه را اینجا بگذارید:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "abadi-db"
+# database_id = "PASTE-ID"
+# migrations_dir = "migrations"
