@@ -1,0 +1,27 @@
+// ساخته‌شده با tools/build-missions.mjs — دستی ویرایش نکنید.
+export const MISSIONS = [
+    {"id":1,"chapter":"لب کویر","goal":{"type":"build","level":2,"count":2},"seed":7013,"prefill":6,"rocks":0,"moveLimit":8,"botMoves":3,"reward":40},
+    {"id":2,"chapter":"لب کویر","goal":{"type":"build","level":2,"count":4},"seed":7153,"prefill":6,"rocks":1,"moveLimit":21,"botMoves":11,"reward":50},
+    {"id":3,"chapter":"لب کویر","goal":{"type":"build","level":3,"count":1},"seed":7306,"prefill":8,"rocks":1,"moveLimit":6,"botMoves":2,"reward":60},
+    {"id":4,"chapter":"لب کویر","goal":{"type":"rocks","level":0,"count":3},"seed":7342,"prefill":8,"rocks":5,"moveLimit":14,"botMoves":7,"reward":70},
+    {"id":5,"chapter":"لب کویر","goal":{"type":"score","level":0,"count":600},"seed":7508,"prefill":8,"rocks":2,"moveLimit":33,"botMoves":19,"reward":80},
+    {"id":6,"chapter":"لب کویر","goal":{"type":"build","level":3,"count":3},"seed":7518,"prefill":8,"rocks":2,"moveLimit":25,"botMoves":14,"reward":90},
+    {"id":7,"chapter":"کنار قنات","goal":{"type":"build","level":4,"count":1},"seed":7632,"prefill":10,"rocks":2,"moveLimit":42,"botMoves":25,"reward":100},
+    {"id":8,"chapter":"کنار قنات","goal":{"type":"rocks","level":0,"count":6},"seed":7746,"prefill":8,"rocks":7,"moveLimit":29,"botMoves":17,"reward":110},
+    {"id":9,"chapter":"کنار قنات","goal":{"type":"score","level":0,"count":1500},"seed":7821,"prefill":10,"rocks":2,"moveLimit":74,"botMoves":46,"reward":120},
+    {"id":10,"chapter":"کنار قنات","goal":{"type":"build","level":3,"count":6},"seed":7974,"prefill":10,"rocks":3,"moveLimit":65,"botMoves":41,"reward":130},
+    {"id":11,"chapter":"کنار قنات","goal":{"type":"build","level":4,"count":2},"seed":8023,"prefill":10,"rocks":3,"moveLimit":51,"botMoves":32,"reward":140},
+    {"id":12,"chapter":"کنار قنات","goal":{"type":"build","level":4,"count":3},"seed":8137,"prefill":10,"rocks":3,"moveLimit":101,"botMoves":66,"reward":150},
+    {"id":13,"chapter":"راه کاروان","goal":{"type":"build","level":5,"count":1},"seed":8251,"prefill":10,"rocks":3,"moveLimit":87,"botMoves":57,"reward":160},
+    {"id":14,"chapter":"راه کاروان","goal":{"type":"score","level":0,"count":3500},"seed":8391,"prefill":10,"rocks":3,"moveLimit":135,"botMoves":91,"reward":170},
+    {"id":15,"chapter":"راه کاروان","goal":{"type":"rocks","level":0,"count":9},"seed":8414,"prefill":10,"rocks":8,"moveLimit":38,"botMoves":25,"reward":180},
+    {"id":16,"chapter":"راه کاروان","goal":{"type":"build","level":4,"count":5},"seed":8515,"prefill":12,"rocks":3,"moveLimit":147,"botMoves":102,"reward":190},
+    {"id":17,"chapter":"راه کاروان","goal":{"type":"build","level":5,"count":2},"seed":8707,"prefill":10,"rocks":3,"moveLimit":194,"botMoves":137,"reward":200},
+    {"id":18,"chapter":"راه کاروان","goal":{"type":"score","level":0,"count":6000},"seed":8795,"prefill":12,"rocks":4,"moveLimit":193,"botMoves":138,"reward":210},
+    {"id":19,"chapter":"شهر فیروزه","goal":{"type":"build","level":5,"count":3},"seed":8844,"prefill":12,"rocks":4,"moveLimit":253,"botMoves":184,"reward":220},
+    {"id":20,"chapter":"شهر فیروزه","goal":{"type":"rocks","level":0,"count":12},"seed":9023,"prefill":12,"rocks":9,"moveLimit":51,"botMoves":36,"reward":230},
+    {"id":21,"chapter":"شهر فیروزه","goal":{"type":"score","level":0,"count":9000},"seed":9072,"prefill":12,"rocks":4,"moveLimit":291,"botMoves":218,"reward":240},
+    {"id":22,"chapter":"شهر فیروزه","goal":{"type":"build","level":6,"count":1},"seed":9212,"prefill":10,"rocks":3,"moveLimit":315,"botMoves":239,"reward":250},
+    {"id":23,"chapter":"شهر فیروزه","goal":{"type":"score","level":0,"count":14000},"seed":9274,"prefill":12,"rocks":4,"moveLimit":390,"botMoves":301,"reward":260},
+    {"id":24,"chapter":"شهر فیروزه","goal":{"type":"build","level":6,"count":2},"seed":9505,"prefill":10,"rocks":2,"moveLimit":332,"botMoves":260,"reward":270}
+];
